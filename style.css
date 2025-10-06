@@ -44,7 +44,7 @@
   #ul-1 li a {
       text-decoration: none;
       color: white;
-      font-size: 1rem;
+      font-size: 16px;
       font-weight: 500;
       transition: color 0.3s, transform 0.2s;
   }
@@ -74,13 +74,13 @@
   }
 
   #my-stuff h2 {
-      font-size: 2.2rem;
+      font-size: 35px;
       margin-bottom: 15px;
       color: #111;
   }
 
   #my-stuff p {
-      font-size: 1.1rem;
+      font-size: 18px;
       margin-bottom: 30px;
   }
 
@@ -101,7 +101,7 @@
   }
 
   #contact-section h2 {
-      font-size: 2rem;
+      font-size: 32px;
       margin-bottom: 20px;
       color: #00bcd4;
   }
@@ -127,7 +127,7 @@
       padding: 10px;
       border: none;
       border-radius: 5px;
-      font-size: 1rem;
+      font-size: 16px;
   }
 
   input[type="text"]:focus,
@@ -141,7 +141,7 @@
       border: none;
       border-radius: 5px;
       padding: 12px;
-      font-size: 1rem;
+      font-size: 16px;
       font-weight: bold;
       cursor: pointer;
       transition: background 0.3s;
@@ -164,7 +164,7 @@
       color: #fff;
       text-align: center;
       padding: 20px 0;
-      font-size: 0.9rem;
+      font-size: 15px;
       letter-spacing: 0.5px;
       border-top: 1px solid #333;
   }
@@ -200,4 +200,58 @@
           width: 200px;
           height: 200px;
       }
+  }
+
+  /* about page styles */
+  #about-page {
+      max-width: 900px;
+      margin: 40px auto;
+      background-color: #fff;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  #about-page p {
+      margin: 15px 0;
+      font-size: 18px;
+  }
+
+  .about-img {
+      display: block;
+      margin: 30px auto 0;
+      width: 250px;
+      border-radius: 10px;
+  }
+
+
+  /* //services page styles// */
+
+  #services-page {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+  }
+
+  .service {
+      background-color: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin: 20px 0;
+      transition: transform 0.3s ease;
+  }
+
+  .service:hover {
+      transform: translateY(-5px);
+  }
+
+  .service h2 {
+      color: #00bcd4;
+      margin-bottom: 10px;
+  }
+
+  .service p {
+      color: #333;
+      font-size: 1rem;
   }

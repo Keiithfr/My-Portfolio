@@ -22,6 +22,6 @@ My project is based on a porfoluio page that showcases my services as a develope
 ---
 
 ##INSTALLATION
-Clone the repository
+### Clone the repository
 ```bash 
 git clone git@github.com:Keiithfr/My-Portfolio.git
